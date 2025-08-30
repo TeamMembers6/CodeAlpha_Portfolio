@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaswanth | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Yaswanth</div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div><div></div><div></div>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="hero-text">
+      <h1>Hi, I'm Thalluru Yaswanth</h1>
+      <p id="typing-text">I'm a Developer</p>
+    </div>
+  </header>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>I'm a passionate developer who loves building beautiful and functional websites. I specialize in modern web
+      technologies and constantly push myself to learn more.</p>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects-grid" id="projects-container"></div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-item"><i class="fab fa-html5"></i><p>HTML5</p></div>
+      <div class="skill-item"><i class="fab fa-css3-alt"></i><p>CSS3</p></div>
+      <div class="skill-item"><i class="fab fa-js"></i><p>JavaScript</p></div>
+      <div class="skill-item"><i class="fab fa-react"></i><p>React</p></div>
+      <div class="skill-item"><i class="fab fa-node-js"></i><p>Node.js</p></div>
+      <div class="skill-item"><i class="fas fa-leaf"></i><p>MongoDB</p></div>
+      <div class="skill-item"><i class="fas fa-server"></i><p>Express.js</p></div>
+      <div class="skill-item"><i class="fab fa-bootstrap"></i><p>Bootstrap</p></div>
+      <div class="skill-item"><i class="fab fa-git-alt"></i><p>Git</p></div>
+      <div class="skill-item"><i class="fas fa-database"></i><p>MySQL</p></div>
+    </div>
+  </section>
+
+  <section id="resume" class="fade-in">
+    <h2>Resume</h2>
+    <p>Click the button below to view/download my resume.</p>
+    <a href="your-resume-link.pdf" class="resume-button" target="_blank">View Resume</a>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>My Details</h3>
+        <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:yeswantthalluru@gmail.com">your.email@example.com</a></div>
+        <div class="contact-item"><i class="fas fa-phone"></i><a href="tel:+1234567890">+1 234 567 890</a></div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Nellore , India</span></div>
+        <div class="social-links">
+          <a href="https://linkedin.com/in/thalluru-yaswanth" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/TeamMembers6" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://x.com/imYashBhai" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-container">
+        <h3>Send me a message</h3>
+        <form class="contact-form">
+          <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" required></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <button type="submit" class="submit-button">Send Message</button>
+          <div id="form-message"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yaswanth. All rights reserved.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
